@@ -1,5 +1,6 @@
 from .abstract_enemy import AbstractEnemy
 
+
 class Goblin(AbstractEnemy):
 
     def __init__(self) -> None:
