@@ -9,7 +9,6 @@ def damage_cases():
 
 @pytest.mark.parametrize("incoming, absorbed, remaining", damage_cases())
 def test_handles_damage_boundaries(incoming, absorbed, remaining):
-    # Arrange: создаем барьер и урон
     barrier = BarrierHandler(30)
     damage = Damage(incoming)
 
