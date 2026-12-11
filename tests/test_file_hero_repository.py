@@ -1,8 +1,8 @@
-from labs.lab3.hero.hero import Hero
-from labs.lab3.hero.hero_class import HeroClass
-from labs.lab3.item.default_catalog import create_default_catalog
-from labs.lab3.progress.achievement import Achievement
-from labs.lab3.storage.file_hero_repository import FileHeroRepository
+from labs.lab5.hero.hero import Hero
+from labs.lab5.hero.hero_class import HeroClass
+from labs.lab5.item.default_catalog import create_default_catalog
+from labs.lab5.progress.achievement import Achievement
+from labs.lab5.storage.file_hero_repository import FileHeroRepository
 
 
 def test_restores_hero_through_new_repository(tmp_path):

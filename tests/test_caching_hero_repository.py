@@ -1,9 +1,9 @@
 from unittest.mock import create_autospec
-from labs.lab3.hero.hero import Hero
-from labs.lab3.hero.hero_class import HeroClass
-from labs.lab3.item.default_catalog import create_default_catalog
-from labs.lab3.storage.hero_repository import HeroRepository
-from labs.lab3.storage.caching_hero_repository import CachingHeroRepository
+from labs.lab5.hero.hero import Hero
+from labs.lab5.hero.hero_class import HeroClass
+from labs.lab5.item.default_catalog import create_default_catalog
+from labs.lab5.storage.hero_repository import HeroRepository
+from labs.lab5.storage.caching_hero_repository import CachingHeroRepository
 
 
 def warrior(name):

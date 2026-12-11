@@ -1,6 +1,6 @@
 import pytest
-from labs.lab3.defense.barrier_handler import BarrierHandler
-from labs.lab3.defense.damage import Damage
+from labs.lab5.defense.barrier_handler import BarrierHandler
+from labs.lab5.defense.damage import Damage
 
 
 def damage_cases():

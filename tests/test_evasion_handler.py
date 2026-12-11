@@ -1,8 +1,8 @@
 from unittest.mock import create_autospec, patch
-from labs.lab3.core.dice import Dice
-from labs.lab3.defense.damage import Damage
-from labs.lab3.defense.damage_handler import DamageHandler
-from labs.lab3.defense.evasion_handler import EvasionHandler
+from labs.lab5.core.dice import Dice
+from labs.lab5.defense.damage import Damage
+from labs.lab5.defense.damage_handler import DamageHandler
+from labs.lab5.defense.evasion_handler import EvasionHandler
 
 
 def test_evades_and_stops_chain():
@@ -13,7 +13,7 @@ def test_evades_and_stops_chain():
     handler.set_next(next_handler)
     damage = Damage(40)
 
-    with patch("labs.lab3.defense.evasion_handler.Dice", return_value=dice) as singleton:
+    with patch("labs.lab5.defense.evasion_handler.Dice", return_value=dice) as singleton:
         handler.handle(damage)
         singleton.assert_called_once_with()
 
@@ -31,7 +31,7 @@ def test_forwards_damage_when_roll_fails():
     handler.set_next(next_handler)
     damage = Damage(40)
 
-    with patch("labs.lab3.defense.evasion_handler.Dice", return_value=dice) as singleton:
+    with patch("labs.lab5.defense.evasion_handler.Dice", return_value=dice) as singleton:
         handler.handle(damage)
         singleton.assert_called_once_with()
 
