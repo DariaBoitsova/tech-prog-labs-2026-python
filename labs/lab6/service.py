@@ -1,7 +1,7 @@
 
-from labs.lab3.game.game_facade import GameFacade
-from labs.lab3.hero.hero import Hero
-from labs.lab3.item.item import Item
+from labs.lab6.game.game_facade import GameFacade
+from labs.lab6.hero.hero import Hero
+from labs.lab6.item.item import Item
 
 from .inventory_errors import InventoryIndexError
 from .mapper import ApiMapper

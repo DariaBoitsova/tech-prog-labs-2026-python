@@ -1,14 +1,14 @@
-from labs.lab3.game.game_facade import GameFacade
-from labs.lab3.hero.hero import Hero
-from labs.lab3.hero.hero_class import HeroClass
-from labs.lab3.item.armor import Armor
-from labs.lab3.item.bow import Bow
-from labs.lab3.item.item import Item
-from labs.lab3.item.staff import Staff
-from labs.lab3.item.weapon import Weapon
-from labs.lab3.tactic.tactic import Tactic
-from labs.lab3.world.expedition_report import ExpeditionReport
-from labs.lab3.world.location import Location
+from labs.lab6.game.game_facade import GameFacade
+from labs.lab6.hero.hero import Hero
+from labs.lab6.hero.hero_class import HeroClass
+from labs.lab6.item.armor import Armor
+from labs.lab6.item.bow import Bow
+from labs.lab6.item.item import Item
+from labs.lab6.item.staff import Staff
+from labs.lab6.item.weapon import Weapon
+from labs.lab6.tactic.tactic import Tactic
+from labs.lab6.world.expedition_report import ExpeditionReport
+from labs.lab6.world.location import Location
 
 from . import responses as dto
 

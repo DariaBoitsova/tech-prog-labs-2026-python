@@ -4,8 +4,8 @@ from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 
-from labs.lab3.core.game_errors import HeroAlreadyExistsError, HeroNotFoundError, InsufficientGoldError
-from labs.lab3.core.unknown_code_error import UnknownCodeError
+from labs.lab6.core.game_errors import HeroAlreadyExistsError, HeroNotFoundError, InsufficientGoldError
+from labs.lab6.core.unknown_code_error import UnknownCodeError
 from .api_error import ApiError, ErrorCode, FieldError
 from .inventory_errors import InventoryIndexError
 

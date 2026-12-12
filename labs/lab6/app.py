@@ -3,7 +3,7 @@ from pathlib import Path
 
 from fastapi import FastAPI
 
-from labs.lab3.game.game_facade import GameFacade
+from labs.lab6.game.game_facade import GameFacade
 from .api_error import ApiError
 from .controllers import catalog, gameplay, heroes
 from .handlers import register_handlers
